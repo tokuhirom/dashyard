@@ -4,7 +4,8 @@
 
 # Dashyard
 
-> **Warning:** This project is under active development. APIs, configuration formats, and features may change without notice.
+> [!WARNING]
+> **This project is no longer maintained.** Development has ended, and no further features, bug fixes, or security updates will be provided. The repository is kept for reference only. Feel free to fork it if you want to continue using or developing it.
 
 An AI-native Prometheus dashboard. Point an LLM at your metrics, get production-ready dashboards in minutes — stored as YAML in git, served from a stateless binary.
 
